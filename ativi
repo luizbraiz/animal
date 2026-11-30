@@ -104,47 +104,50 @@
             <img src="escondidinho.jfif" alt="lagosta boxiadora escondidada na natureza">
             <img src="Q734MWPRGVPBRCANY4J2KTTU7U.jpg" alt="rosto da lagosta em detalhe">
         </div>
-        
         <!-- HTML 2: Título 2 (h2) -->
         <h2>Características e Apresentação</h2>
         
         <p>
-           
+           Também conhecida como tamarutaca ou camarão-louva-a-deus, a lagosta boxeadora (pertencente à ordem Stomatopoda) não é exatamente uma lagosta nem um camarão, mas sim um crustáceo marinho de aparência exótica e cores vibrantes. Seu corpo é alongado, segmentado e protegido por uma carapaça resistente que mistura tons de verde, azul, laranja e vermelho. Medindo geralmente entre 10 e 30 centímetros, ela se destaca por seus olhos proeminentes montados em hastes móveis e por suas poderosas patas dianteiras raptoriais, adaptadas para golpear com extrema velocidade e força.
         </p>
 
         <h2>Habitat Natural</h2>
         
         <p>
-           
+           A lagosta boxeadora habita principalmente águas marinhas rasas, tropicais e subtropicais ao redor do mundo, sendo muito comum nos oceanos Índico e Pacífico, além do litoral brasileiro. Ela prefere viver escondida em fendas de recifes de corais, sob rochas ou em tocas escavadas no fundo arenoso e lamacento do mar. Passa a maior parte do tempo abrigada nesses refúgios, saindo apenas para caçar ou defender agressivamente seu território contra intrusos.
         </p>
 
         <h2>Alimentação</h2>
         
         <p>
-           
+           É uma predadora carnívora voraz e altamente eficiente, cuja dieta varia conforme o formato de suas garras. As espécies classificadas como "esmagadoras" alimentam-se de presas com carapaças duras, como caranguejos, moluscos, caramujos e ostras, quebrando suas conchas com golpes violentos. Já as espécies "perfuradoras" preferem presas de corpo mole, como peixes, camarões e vermes marinhos, utilizando suas garras pontiagudas para empalar o alvo em frações de segundo.
         </p>
 
         <h2>Curiosidades</h2>
-        <!-- HTML 3: Parágrafo 4 -->
+       
         <p>
-            
+            Além de possuir um dos golpes mais rápidos do reino animal — capaz de ferver a água ao redor e gerar faíscas de luz devido ao fenômeno da cavitação —, a lagosta boxeadora detém um dos sistemas visuais mais complexos da natureza. Seus olhos enxergam espectros invisíveis aos humanos, como luz ultravioleta e polarizada, e se movem de forma independente. Por conta de sua força descomunal e temperamento territorialista, ela raramente sobrevive em aquários comuns, pois consegue estilhaçar o vidro com facilidade.
         </p>
 
-        <!-- HTML 2: Título 3 (h3) -->
+
+        
         <h3>10 Fatos Interessantes sobre o camarão boxeador</h3>
         <!-- HTML 4: Lista com 10 tópicos -->
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
+        <h3>10 Fatos Interessantes sobre o camarão boxeador</h3> <!-- HTML 4: Lista com 10 tópicos -->
+<ul>
+  <li><strong>Soco ultrarrápido:</strong> Suas patas dianteiras atingem até 80 km/h, criando uma aceleração comparável à de uma bala de calibre .22.</li>
+  <li><strong>Onda de choque mortal:</strong> O impacto do golpe gera bolhas de cavitação que implodem, produzindo luz, calor intenso e uma segunda onda de choque capaz de atordoar ou matar a presa mesmo se o soco errar.</li>
+  <li><strong>Visão superavançada:</strong> Possui um dos sistemas visuais mais complexos do reino animal, com até 16 tipos de fotorreceptores (humanos têm apenas 3), permitindo enxergar luz ultravioleta, infravermelha e polarizada.</li>
+  <li><strong>Olhos independentes:</strong> Cada olho é montado em uma haste móvel e possui percepção de profundidade trinocular individual, permitindo que olhe para duas direções diferentes ao mesmo tempo.</li>
+  <li><strong>Dois estilos de caça:</strong> As espécies se dividem entre "esmagadores" (com garras em forma de clava para quebrar conchas e carapaças) e "perfuradores" (com garras pontiagudas para empalar peixes e presas moles).</li>
+  <li><strong>Não é um camarão de verdade:</strong> Apesar do nome popular e de ser conhecido no Brasil como tamarutaca ou tamburutaca, ele pertence à ordem dos estomatópodes, sendo um parente distante dos camarões, caranguejos e lagostas.</li>
+  <li><strong>Inimigo dos aquários:</strong> Devido à força brutal de seu golpe, espécies esmagadoras raramente são mantidas em aquários domésticos, pois conseguem rachar ou quebrar o vidro com facilidade.</li>
+  <li><strong>Armadura inspiradora:</strong> A estrutura microscópica em espiral de suas garras absorve impactos extremos sem quebrar, servindo de modelo para engenheiros criarem coletes à prova de balas e materiais aeroespaciais.</li>
+  <li><strong>Linhagem ancestral:</strong> Os estomatópodes surgiram há cerca de 400 milhões de anos, evoluindo de forma independente dos outros crustáceos muito antes do aparecimento dos dinossauros.</li>
+  <li><strong>Comunicação secreta:</strong> Utilizam padrões de luz polarizada refletidos em suas carapaças para enviar sinais de acasalamento ou advertência territorial que seus predadores não conseguem enxergar.</li>
+</ul>
+</div>
+
     </div>
 
 </body>
